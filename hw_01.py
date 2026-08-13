@@ -1,6 +1,6 @@
 """Oleg Nagornyi HW #6.1"""
 
-# імпорт класу UserDict для створення нової адресної книги
+# імпорт класу UserDict для створення нової адресної книги.
 from collections import UserDict
 
 # клас Field для зберігання значень полів
